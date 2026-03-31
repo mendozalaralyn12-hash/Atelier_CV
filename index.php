@@ -27,7 +27,7 @@
     color:var(--text);
   }
 
-  /* HEADER */
+
   .topbar{
     display:flex;
     justify-content:space-between;
@@ -51,7 +51,7 @@
     text-transform:uppercase;
   }
 
-  /* MAIN */
+
   .page{
     max-width:920px;
     margin:60px auto;
@@ -64,7 +64,6 @@
     border:1px solid var(--soft);
   }
 
-  /* TITLE */
   .form-header{
     margin-bottom:42px;
   }
@@ -81,7 +80,7 @@
     font-size:14px;
   }
 
-  /* SECTION */
+
   .section{
     margin-bottom:36px;
   }
@@ -94,7 +93,6 @@
     text-transform:uppercase;
   }
 
-  /* GRID */
   .grid-2, .grid-3{
     display:grid;
     gap:18px;
@@ -103,14 +101,12 @@
   .grid-2{grid-template-columns:1fr 1fr;}
   .grid-3{grid-template-columns:1fr 1fr 1fr;}
 
-  /* FIELD */
   .field{
     display:flex;
     flex-direction:column;
     gap:8px;
   }
 
-  /* LABEL */
   label{
     font-size:10px;
     color:var(--muted);
@@ -118,7 +114,6 @@
     text-transform:uppercase;
   }
 
-  /* INPUTS */
   input, textarea{
     width:100%;
     height:44px;
@@ -130,7 +125,6 @@
     transition:.2s ease;
   }
 
-  /* TEXTAREA FIX */
   textarea{
     height:auto;
     min-height:110px;
@@ -144,7 +138,6 @@
     border-color:var(--gold);
   }
 
-  /* EXPERIENCE */
   .exp-entry{
     border:1px solid var(--soft);
     margin-bottom:14px;
@@ -165,7 +158,6 @@
     padding:18px;
   }
 
-  /* BUTTONS */
   .add-btn{
     margin-top:14px;
     height:44px;
@@ -183,7 +175,6 @@
     background:var(--gold-soft);
   }
 
-  /* SUBMIT */
   .submit{
     margin-top:40px;
     display:flex;
@@ -197,7 +188,6 @@
     color:var(--muted);
   }
 
-  /* FIXED BUTTON SIZE */
   .submit button{
     height:48px;
     min-width:180px;
@@ -215,7 +205,6 @@
     opacity:.9;
   }
 
-  /* RESPONSIVE */
   @media(max-width:700px){
     .grid-2,.grid-3{grid-template-columns:1fr;}
     .topbar{padding:20px;}
@@ -241,7 +230,6 @@
 
 <form action="controller/CVController.php" method="POST" enctype="multipart/form-data">
 
-<!-- PERSONAL -->
 <div class="section">
 <h3>Personal Information</h3>
 
@@ -272,7 +260,6 @@
 </div>
 </div>
 
-<!-- EXPERIENCE -->
 <div class="section">
 <h3>Experience</h3>
 
@@ -280,19 +267,16 @@
 <button type="button" class="add-btn" onclick="addExp()">+ Add Experience</button>
 </div>
 
-<!-- EDUCATION -->
 <div class="section">
 <h3>Education</h3>
 <textarea name="education"></textarea>
 </div>
 
-<!-- SKILLS -->
 <div class="section">
 <h3>Skills</h3>
 <input type="text" name="skills">
 </div>
 
-<!-- PHOTO -->
 <div class="section">
 <h3>Photo</h3>
 <input type="file" name="photo" style="padding:10px;height:auto;">
